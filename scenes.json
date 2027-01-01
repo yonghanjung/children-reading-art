@@ -63,6 +63,21 @@
     },
     {
       "book": 1600,
+      "section": 2,
+      "page": 8,
+      "bookPage": 10,
+      "file": "original-1600-2-8.webp",
+      "caption": "Inside the house in the air, Dorothy waits on the floor while Toto runs around and barks.",
+      "sectionTitle": "Chapter I The Cyclone",
+      "key": "1600.1.7",
+      "width": 920,
+      "height": 1150,
+      "bytes": 202998,
+      "sha256": "3f9e114244a8cbe41b1b9a164528edc4e51af5973f16a23f79317ec59c3aa186",
+      "verified": true
+    },
+    {
+      "book": 1600,
       "section": 3,
       "page": 2,
       "bookPage": 14,
@@ -3588,6 +3603,21 @@
     },
     {
       "book": 2500,
+      "section": 7,
+      "page": 6,
+      "bookPage": 41,
+      "file": "original-2500-7-6.webp",
+      "caption": "Pinocchio looks at the three cores and the peel after he has eaten all the pears.",
+      "sectionTitle": "CHAPTER 7 Geppetto returns home and gives his own breakfast to the Marionette",
+      "key": "2500.6.5",
+      "width": 972,
+      "height": 1215,
+      "bytes": 200262,
+      "sha256": "b5a0ede52d631e8a6f9d255787fa508904b69ac097dde6af2dcc7eacfd417d18",
+      "verified": true
+    },
+    {
+      "book": 2500,
       "section": 8,
       "page": 3,
       "bookPage": 45,
@@ -5084,6 +5114,21 @@
       "height": 1093,
       "bytes": 220124,
       "sha256": "7325d53ecd80134da21745a8325141ce4d5639bd9c55cffc3822a7433ff1ff00",
+      "verified": true
+    },
+    {
+      "book": 2900,
+      "section": 9,
+      "page": 16,
+      "bookPage": 269,
+      "file": "original-2900-9-16.webp",
+      "caption": "Rikki-tikki rocks from side to side as he watches the tiny dusty-brown Karait.",
+      "sectionTitle": "“Rikki-Tikki-Tavi”",
+      "key": "2900.8.15",
+      "width": 920,
+      "height": 1150,
+      "bytes": 227918,
+      "sha256": "6eb2c370eeb50002ff94becd0fa77192df9cfcc22d984bb2199e046500d379b3",
       "verified": true
     },
     {
@@ -7064,6 +7109,21 @@
       "height": 1150,
       "bytes": 185296,
       "sha256": "f2b1b50544474f877d57f15a911429bc4056a895dbb340d8214324f4790b41c9",
+      "verified": true
+    },
+    {
+      "book": 3100,
+      "section": 1,
+      "page": 14,
+      "bookPage": 14,
+      "file": "original-3100-1-14.webp",
+      "caption": "Jane asks everyone to stop digging in case sand falls all the way to Australia.",
+      "sectionTitle": "CHAPTER I BEAUTIFUL AS THE DAY",
+      "key": "3100.0.13",
+      "width": 854,
+      "height": 1068,
+      "bytes": 218040,
+      "sha256": "f9bde04a11295a9bc0cf019cf6781282dad54c884509e56556259058d17e52c0",
       "verified": true
     },
     {
@@ -9889,6 +9949,21 @@
     {
       "book": 3400,
       "section": 24,
+      "page": 3,
+      "bookPage": 359,
+      "file": "original-3400-24-3.webp",
+      "caption": "Aunt Polly touches her collar as Pollyanna talks about the dancing rainbow.",
+      "sectionTitle": "CHAPTER XXIV. JOHN PENDLETON",
+      "key": "3400.23.2",
+      "width": 920,
+      "height": 1150,
+      "bytes": 201068,
+      "sha256": "9e4e525d2fdba1e27ef9d45e9ae102cdd544cd0ff55cc415fafa17dbaacf6a4b",
+      "verified": true
+    },
+    {
+      "book": 3400,
+      "section": 24,
       "page": 8,
       "bookPage": 364,
       "file": "original-3400-24-8.webp",
@@ -10817,6 +10892,21 @@
       "verified": true
     },
     {
+      "book": 4800,
+      "section": 5,
+      "page": 11,
+      "bookPage": 71,
+      "file": "original-4800-5-11.webp",
+      "caption": "Gluck watches new streams wind through the Treasure Valley as flowers spring up along the banks.",
+      "sectionTitle": "CHAPTER V HOW LITTLE GLUCK SET OFF ON AN EXPEDITION TO THE GOLDEN RIVER, AND HOW HE PROSPERED THEREIN, WITH OTHER MATTERS OF INTEREST",
+      "key": "4800.4.10",
+      "width": 710,
+      "height": 888,
+      "bytes": 224432,
+      "sha256": "8d660bd679ae40dac5eb294faa8cf6a5a1c7e3cd74d679a45fe5b4c2c0cd133e",
+      "verified": true
+    },
+    {
       "book": 5000,
       "section": 1,
       "page": 1,
@@ -11419,6 +11509,21 @@
     {
       "book": 5000,
       "section": 17,
+      "page": 2,
+      "bookPage": 208,
+      "file": "original-5000-17-2.webp",
+      "caption": "When Irene asks about her ring, the king says it once belonged to her mother.",
+      "sectionTitle": "CHAPTER 17 Springtime",
+      "key": "5000.16.1",
+      "width": 920,
+      "height": 1150,
+      "bytes": 225194,
+      "sha256": "3163ccfb12f7d8e7a2cf4a214c9fa7fdaf52c9f771b2a11215aa5ee3be6f6e0c",
+      "verified": true
+    },
+    {
+      "book": 5000,
+      "section": 17,
       "page": 7,
       "bookPage": 213,
       "file": "original-5000-17-7.webp",
@@ -11519,6 +11624,21 @@
       "height": 1215,
       "bytes": 147338,
       "sha256": "7a2d69bed10b0666694274252aae4a9110e4301925317314d13b1ff98e4009df",
+      "verified": true
+    },
+    {
+      "book": 5000,
+      "section": 20,
+      "page": 5,
+      "bookPage": 252,
+      "file": "original-5000-20-5.webp",
+      "caption": "What looks like a strand of spider silk in the dawn light is Irene’s own thread.",
+      "sectionTitle": "CHAPTER 20 Irene's Clue",
+      "key": "5000.19.4",
+      "width": 920,
+      "height": 1150,
+      "bytes": 221828,
+      "sha256": "cc6b7b61e7e13975ad275092854f09a635db77b1d84731e089f31193cb00914c",
       "verified": true
     },
     {
